@@ -2,8 +2,8 @@
   "schema": 1,
   "product": "QQ Linux",
   "source": "https://im.qq.com/linuxqq/index.shtml",
-  "updated_at": "2026-11-15T15:04:35+00:00",
-  "latest": "3.2.35",
+  "updated_at": "2026-12-18T14:30:02+00:00",
+  "latest": "3.2.36",
   "versions": [
     {
       "version": "3.2.22",
@@ -740,7 +740,110 @@
         }
       },
       "config_url": "https://cdn-go.cn/qq-web/im.qq.com_new/latest/rainbow/linuxConfig.js"
+    },
+    {
+      "version": "3.2.36",
+      "released": "2026-12-02T00:00:00+00:00",
+      "packages": {
+        "x86_64": {
+          "deb": {
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/94678ac2/QQ_3.2.36_261202_amd64_01.deb",
+            "status": null,
+            "size": null,
+            "last_modified": null,
+            "etag": null,
+            "md5": null,
+            "sha256": null,
+            "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
+            "download_error": "Forbidden"
+          },
+          "rpm": {
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/94678ac2/QQ_3.2.36_261202_x86_64_01.rpm",
+            "status": null,
+            "size": null,
+            "last_modified": null,
+            "etag": null,
+            "md5": null,
+            "sha256": null,
+            "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
+            "download_error": "Forbidden"
+          },
+          "appimage": {
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/94678ac2/QQ_3.2.36_261202_x86_64_01.AppImage",
+            "status": null,
+            "size": null,
+            "last_modified": null,
+            "etag": null,
+            "md5": null,
+            "sha256": null,
+            "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
+            "download_error": "_ssl.c:1130: The handshake operation timed out"
+          }
+        },
+        "arm64": {
+          "deb": {
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/94678ac2/QQ_3.2.36_261202_arm64_01.deb",
+            "status": null,
+            "size": null,
+            "last_modified": null,
+            "etag": null,
+            "md5": null,
+            "sha256": null,
+            "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
+            "download_error": "Forbidden"
+          },
+          "rpm": {
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/94678ac2/QQ_3.2.36_261202_aarch64_01.rpm",
+            "status": null,
+            "size": null,
+            "last_modified": null,
+            "etag": null,
+            "md5": null,
+            "sha256": null,
+            "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
+            "download_error": "Forbidden"
+          },
+          "appimage": {
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/94678ac2/QQ_3.2.36_261202_arm64_01.AppImage",
+            "status": null,
+            "size": null,
+            "last_modified": null,
+            "etag": null,
+            "md5": null,
+            "sha256": null,
+            "error": "Remote end closed connection without response",
+            "download_error": "Forbidden"
+          }
+        },
+        "loongarch64": {
+          "deb": {
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/94678ac2/QQ_3.2.36_261202_loongarch64_01.deb",
+            "status": null,
+            "size": null,
+            "last_modified": null,
+            "etag": null,
+            "md5": null,
+            "sha256": null,
+            "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
+            "download_error": "_ssl.c:1130: The handshake operation timed out"
+          }
+        },
+        "mips64el": {
+          "deb": {
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.33/release/3f89efc5/QQ_3.2.32_260812_mips64el_01.deb",
+            "status": null,
+            "size": null,
+            "last_modified": null,
+            "etag": null,
+            "md5": null,
+            "sha256": null,
+            "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>",
+            "download_error": "Forbidden"
+          }
+        }
+      },
+      "config_url": "https://cdn-go.cn/qq-web/im.qq.com_new/latest/rainbow/linuxConfig.js"
     }
   ],
-  "last_seen": "3.2.35"
+  "last_seen": "3.2.36"
 }
